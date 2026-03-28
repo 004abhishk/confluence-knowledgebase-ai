@@ -1,0 +1,21 @@
+1. This creates a hidden folder .venv inside your project.
+    python3 -m venv .venv
+
+2. Virtual env
+    source .venv/bin/activate
+
+3. pip install --upgrade pip
+
+4. pip install python-dotenv
+5. pip install langgraph
+6. pip install langchain langgraph langchain-google-genai
+7. pip install langchain langgraph langchain-openai
+8. pip install google-generativeai
+9. pip install langchain
+10. pip install pinecone sentence-transformers
+11. pip install langchain-community
+12. pip install langchain-huggingface 
+13. pip install sentence-transformers
+14. pip install pinecone-client 
+15. pip install beautifulsoup4 
+16. pip install schedule
